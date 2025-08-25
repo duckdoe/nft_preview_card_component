@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+:root {
+  --Blue-500: hsl(215, 51%, 70%);
+  --Cyan-400: hsl(178, 100%, 50%);
+  --Blue-950: hsl(217, 54%, 11%);
+  --Blue-900: hsl(216, 50%, 16%);
+  --Blue-800: hsl(215, 32%, 27%);
+  --White: hsl(0, 0%, 100%);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img{
+  width: 100%;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background: var(--Blue-950);
+  font-size: 1.125rem;
+}
+main{
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#card{
+  width: 350px;
+  padding: 24px;
+  background-color: var(--Blue-900);
+  border-radius: 20px;
+}
+
+#card img{
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+}
+
+h2{
+  color: var(--White);
+  margin-top: 20px;
+  font-family: 600;
+  cursor: pointer;
+  transition: .1s;
+}
+
+h2:hover{
+  color: var(--Cyan-400);
+}
+
+p{
+  margin-top: 20px;
+  line-height: 30px;
+  color: var(--Blue-500);
+}
+
+#nft_info{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-bottom: 20px;
+  border-bottom:  1px solid var(--Blue-800);
+  margin-top: 20px;
+}
+
+#nft_info strong{
+  width: 50%;
+  display: flex;
+  align-items: center;
+  color: var(--Cyan-400)
+}
+
+strong img{
+  width: 12px;
+  margin-right: 8px;
+}
+
+span{
+  display: flex;
+  align-items: center;
+  color: var(--Blue-500);
+  margin-top: 20px;
+}
+
+span img{
+  width:50%;
+  width: 20px;
+  margin-right: 8px;
+}
+
+#profile{
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  color: var(--Blue-500);
+  font-weight: 500;
+}
+
+#profile img{
+  width: 40px;
+  border: 1px solid var(--White);
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+#profile strong{
+  margin-left: 6px;
+  font-weight: 500;
+  color: var(--White);
+  cursor: pointer;
+  transition: .1s;
+}
+
+#profile strong:hover{
+  color: var(--Cyan-400);
+}
+
+#img_hover{
+  position: relative;
+  cursor: pointer;
+}
+
+#img_hover:hover > .blue_background{
+  display: flex;
+}
+
+.blue_background{
+  background-color: hsl(178, 100%, 50%, .5);
+  border-radius: 10px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: calc(100% - 5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+.blue_background img{
+  width: 40px;
+}
+
+@media (width > 768px) {
+  #card{
+    width: 400px;
+  }
+}
